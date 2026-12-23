@@ -211,7 +211,7 @@ See **[TESTING.md](TESTING.md)** and **[VERIFICATION_REPORT.md](VERIFICATION_REP
 
 ## Author & Maintainers
 
-- **Govind Dubey** ([govinddubeycse+pqblocks@gmail.com](mailto:govinddubeycse+pqblocks@gmail.com))
+- **Govind Dubey** ([contact@pqblocks.org](mailto:contact@pqblocks.org))
 - **The PQBlocks Authors** ([https://github.com/PQBlocks](https://github.com/PQBlocks))
 
 ---
