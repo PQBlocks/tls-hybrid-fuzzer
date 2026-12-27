@@ -1,10 +1,10 @@
 # pqblocks-tls
 
-[![Status: Stable](https://img.shields.io/badge/status-Stable-059669.svg)](https://pqblocks.github.io)
+[![Status: Stable](https://img.shields.io/badge/status-Stable-059669.svg)](https://pqblocks.org)
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](LICENSE)
 [![Python: >=3.10](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13%20%7C%203.14-blue)](https://pypi.org/project/pqblocks-tls/)
 [![PyPI version](https://img.shields.io/pypi/v/pqblocks-tls.svg)](https://pypi.org/project/pqblocks-tls/)
-[![Docs](https://img.shields.io/badge/docs-pqblocks.github.io-059669.svg)](https://pqblocks.github.io/packages/tls/)
+[![Docs](https://img.shields.io/badge/docs-docs.pqblocks.org-059669.svg)](https://docs.pqblocks.org/packages/tls/)
 
 Post-quantum hybrid TLS 1.3 handshake fuzzer and verification harness combining **X25519** and **ML-KEM-768** (FIPS 203).
 
@@ -98,7 +98,7 @@ Install the package via pip:
 pip install pqblocks-tls
 ```
 
-Package & documentation: [PyPI (`pqblocks-tls`)](https://pypi.org/project/pqblocks-tls/) · [PQBlocks Docs](https://pqblocks.github.io/packages/tls/)
+Package & documentation: [PyPI (`pqblocks-tls`)](https://pypi.org/project/pqblocks-tls/) · [PQBlocks Docs](https://docs.pqblocks.org/packages/tls/)
 
 Or install from source:
 
